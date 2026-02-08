@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Jungwon! 🎂</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Floating cats -->
+    <div class="floating-cat cat-1">🐱</div>
+    <div class="floating-cat cat-2">😺</div>
+    <div class="floating-cat cat-3">😸</div>
+    <div class="floating-cat cat-4">😻</div>
+    <div class="floating-cat cat-5">🐈</div>
+    <div class="floating-cat cat-6">😽</div>
+    
+    <!-- Sparkles -->
+    <div class="sparkle sparkle-1">✨</div>
+    <div class="sparkle sparkle-2">⭐</div>
+    <div class="sparkle sparkle-3">💫</div>
+    <div class="sparkle sparkle-4">✨</div>
+    <div class="sparkle sparkle-5">🌟</div>
+    <div class="sparkle sparkle-6">⭐</div>
+    
+    <div class="main-container">
+        <div class="birthday-card">
+            <!-- Cake Animation -->
+            <div class="cake-icon">🎂</div>
+            
+            <!-- Title -->
+            <h1 class="birthday-title">Happy Birthday</h1>
+            <h2 class="birthday-subtitle">Jungwon 🎉</h2>
+            
+            <!-- Hearts Animation -->
+            <div class="hearts">
+                <span>💖</span>
+                <span>💝</span>
+                <span>💖</span>
+                <span>💝</span>
+                <span>💖</span>
+            </div>
+            
+            <!-- QR Code Section -->
+            <div class="qr-section">
+                <div class="qr-code">
+                    <!-- GANTI BAGIAN INI dengan QR code kamu sendiri -->
+                    <img src="qr-code.png" 
+                         alt="QR Code untuk Ucapan" 
+                         class="qr-image">
+                    <!-- Atau kalau mau pakai link online:
+                    <img src="LINK_QR_CODE_KAMU_DISINI.png" 
+                         alt="QR Code untuk Ucapan" 
+                         class="qr-image">
+                    -->
+                </div>
+                <h3 class="qr-title">🎂 Birthday Message for Jungwon 🎁</h3>
+                <p class="qr-instruction">
+                    📱 Scan the QR Code above to send your special birthday wishes! 🎈
+                </p>
+                
+                <!-- Google Form Button -->
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSe01QazQPb_RA8duRaAHJbghFy0BEkBayxAEDx-KW3jYE5sXg/viewform" target="_blank" class="gform-btn">
+                    📝 Write Your Message Here
+                </a>
+            </div>
+            
+            <!-- Confetti Button -->
+            <div class="text-center">
+                <button class="confetti-btn" onclick="celebrate()">
+                    🎉 Let's Celebrate! 🎊
+                </button>
+                
+                <!-- Button to View Messages Page -->
+                <a href="messages.html" class="view-messages-btn">
+                    💌 View Birthday Messages
+                </a>
+            </div>
+            
+            <!-- Additional Cute Elements -->
+            <div class="footer-message">
+                <p>Made with 💕 for our beloved Jungwon</p>
+                <div class="cute-icons">
+                    🎈 🎀 🎁 🍰 🎵 ⭐
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+/* ========================================
+   MESSAGES PAGE STYLES
+   ======================================== */
+
+.messages-page {
+    background: linear-gradient(135deg, var(--butterscotch) 0%, var(--strawberry) 50%, var(--mint) 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* ========================================
+   BACK BUTTON
+   ======================================== */
+.back-btn-container {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+}
+
+.back-btn {
+    display: inline-block;
+    background: white;
+    color: var(--brown);
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid var(--golden);
+}
+
+.back-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    background: var(--golden);
+    color: var(--brown);
+    text-decoration: none;
+}
+
+/* ========================================
+   MESSAGES CONTAINER
+   ======================================== */
+.messages-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   HEADER
+   ======================================== */
+.messages-header {
+    text-align: center;
+    margin-bottom: 50px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 3px solid var(--golden);
+}
+
+.messages-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--brown);
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(241, 188, 82, 0.3);
+}
+
+.messages-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--golden);
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.messages-description {
+    font-size: 1.1rem;
+    color: var(--brown);
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+/* ========================================
+   MESSAGES GRID
+   ======================================== */
+.messages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* ========================================
+   MESSAGE CARD
+   ======================================== */
+.message-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    border: 3px solid var(--golden);
+    transition: all 0.3s ease;
+    animation: fadeInUp 0.5s ease-out;
+    margin-bottom: 10px;
+}
+
+.message-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    border-color: var(--brown);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.message-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--butterscotch);
+}
+
+.message-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--strawberry), var(--golden));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-right: 15px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border: 3px solid white;
+}
+
+.message-info {
+    flex: 1;
+}
+
+.message-name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--brown);
+    margin-bottom: 5px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.message-date {
+    font-size: 0.9rem;
+    color: #888;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.message-text {
+    color: var(--brown);
+    line-height: 1.8;
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: var(--butterscotch);
+    border-radius: 12px;
+    min-height: 60px;
+    font-weight: 400;
+}
+
+.message-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 15px;
+    border-top: 2px dashed var(--mint);
+}
+
+.message-emoji {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.message-emoji:hover {
+    transform: scale(1.3);
+}
+
+/* ========================================
+   LOADING STATE
+   ======================================== */
+.loading-state {
+    text-align: center;
+    padding: 60px 20px;
+    grid-column: 1 / -1;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid var(--mint);
+    border-top: 5px solid var(--golden);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-state p {
+    color: var(--brown);
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* ========================================
+   EMPTY STATE
+   ======================================== */
+.empty-state {
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.empty-icon {
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+.empty-state h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+
+.empty-state p {
+    color: var(--brown);
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--golden);
+    color: var(--brown);
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(241, 188, 82, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(241, 188, 82, 0.5);
+    text-decoration: none;
+    color: var(--brown);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 768px) {
+    .messages-title {
+        font-size: 2.5rem;
+    }
+    
+    .messages-subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .messages-header {
+        padding: 30px 20px;
+    }
+    
+    .messages-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .message-card {
+        padding: 25px;
+        border-width: 2px;
+    }
+    
+    .message-avatar {
+        width: 50px;
+        height: 50px;
+        font-size: 1.6rem;
+        border-width: 2px;
+    }
+    
+    .message-name {
+        font-size: 1.1rem;
+    }
+    
+    .message-text {
+        font-size: 1rem;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .messages-title {
+        font-size: 2rem;
+    }
+    
+    .messages-subtitle {
+        font-size: 1.3rem;
+    }
+    
+    .messages-description {
+        font-size: 1rem;
+    }
+    
+    .back-btn {
+        font-size: 0.9rem;
+        padding: 10px 25px;
+    }
+    
+    .message-card {
+        padding: 20px;
+    }
+    
+    .message-avatar {
+        width: 45px;
+        height: 45px;
+        font-size: 1.4rem;
+    }
+    
+    .message-text {
+        font-size: 0.95rem;
+        padding: 10px;
+    }
+    
+    .message-emoji {
+        font-size: 1.3rem;
+    }
+}
