@@ -155,8 +155,16 @@
     font-weight: 700;
     font-size: 1.2rem;
     color: var(--brown);
-    margin-bottom: 5px;
+    margin-bottom: 3px;
     font-family: 'Poppins', sans-serif;
+}
+
+.message-username {
+    font-size: 0.95rem;
+    color: var(--golden);
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 5px;
 }
 
 .message-date {

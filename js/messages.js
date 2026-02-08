@@ -82,6 +82,7 @@ function createMessageCard(message, index) {
             <div class="message-avatar">${randomEmoji}</div>
             <div class="message-info">
                 <div class="message-name">${escapeHtml(name)}</div>
+                ${username ? `<div class="message-username">@${escapeHtml(username)}</div>` : ''}
                 <div class="message-date">${date}</div>
             </div>
         </div>
